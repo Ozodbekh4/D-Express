@@ -1,0 +1,120 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+header {
+  margin: 0 auto;
+  position: relative;
+  width: 1440px;
+  height: 679px;
+  background-image: url(../../assets/img/Rectangle\ 1.png);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: white;
+}
+header .header-content h1 {
+  font-family: Avenir;
+  font-weight: 900;
+  font-size: 48px;
+  line-height: 100%;
+  color: #fff;
+  margin: 0;
+  margin-top: 109px;
+  margin-left: 104px;
+}
+header .header-content p {
+  font-family: Avenir;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #fff;
+  margin: 0;
+  margin-top: 23px;
+  margin-left: 104px;
+}
+header .header-content .btns {
+  display: flex;
+  gap: 21px;
+  margin-top: 44px;
+  margin-left: 104px;
+}
+header .header-content .btns button {
+  background-color: transparent;
+  border: 2px solid white;
+  transition: all 1s ease-in-out;
+}
+header .header-content .btns button:hover {
+  background: #fff;
+  color: #043CAA;
+  cursor: pointer;
+}
+header .header-content .inp {
+  width: 488px;
+  height: 48px;
+  margin-top: 52px;
+  margin-left: 104px;
+  background-color: #DEE9FF;
+  border-radius: 50px;
+  display: flex;
+  align-items: center;
+}
+header .header-content .inp img {
+  width: 17.49px;
+  height: 17.49px;
+  margin-left: 14px;
+}
+header .header-content .inp .inp-1 {
+  width: 320px;
+  height: 48px;
+  border: none;
+  outline: none;
+  background-color: inherit;
+  font-family: Avenir;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  margin: 0;
+  color: #000;
+  margin-left: 11px;
+}
+header .header-content .inp .inp-1::-moz-placeholder {
+  color: #7a7a7a;
+}
+header .header-content .inp .inp-1::placeholder {
+  color: #7a7a7a;
+}
+header .header-content .inp .btn-1 {
+  width: 127px;
+  height: 48px;
+  background-color: #1BC768;
+  border: none;
+  border-bottom-right-radius: 50px;
+  border-top-right-radius: 50px;
+  font-family: Avenir;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  margin: 0;
+  color: #fff;
+  transition: background-color 0.3s ease;
+  cursor: pointer;
+}
+header .header-content .inp .btn-1:hover {
+  background-color: #45a049;
+}
+header .doc-img {
+  position: absolute;
+  top: 179px;
+  left: 885px;
+  z-index: 99;
+}
+header .doc-img img {
+  width: 483px;
+  height: 500px;
+}/*# sourceMappingURL=Header.css.map */

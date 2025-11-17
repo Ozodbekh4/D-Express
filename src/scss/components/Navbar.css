@@ -1,0 +1,21 @@
+.navbar {
+  background-color: transparent;
+  overflow: hidden;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 38px 105px 0;
+}
+.navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 48px;
+}
+.navbar ul li a {
+  text-decoration: none;
+  color: #ffffff;
+  font-weight: bold;
+}
+.navbar ul li a:hover {
+  color: #4caf50;
+}/*# sourceMappingURL=Navbar.css.map */

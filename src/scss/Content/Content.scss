@@ -1,0 +1,342 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+main {
+  margin: 0 auto;
+  width: 1440px;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  h1 {
+    font-family: Avenir;
+    font-weight: 900;
+    font-size: 36px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #043CAA;
+    margin: 0;
+    margin-top: 94px;
+  }
+
+  .line {
+    width: 91px;
+    height: 5px;
+    background: linear-gradient(to right, #043CAA 50%, #1BC768 50%);
+    border-radius: 15px;
+    margin-top: 5px;
+  }
+
+  .imgs {
+    width: 564px;
+    height: 69px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 56px;
+  }
+
+  .benefits {
+    width: 1018.05px;
+    height: 1654.7px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 113px;
+
+    h1 {
+      font-family: Avenir;
+      font-weight: 900;
+      font-size: 36px;
+      line-height: 100%;
+      letter-spacing: 0%;
+      text-align: center;
+      color: #043CAA;
+      margin: 0;
+    }
+
+    .line1 {
+      width: 91px;
+      height: 5px;
+      background: linear-gradient(to right, #043CAA 50%, #1BC768 50%);
+      border-radius: 15px;
+      margin-top: 5px;
+    }
+
+    .card1 {
+      width: 1018.05px;
+      height: 518.16px;
+      margin-top: 10px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+
+      .left {
+        width: 367.8px;
+        height: 298px;
+
+        h3 {
+          font-family: Avenir;
+          font-weight: 800;
+          font-size: 24px;
+          line-height: 100%;
+          letter-spacing: 0%;
+          color: #043CAA;
+          margin: 0;
+        }
+
+        .ul {
+          width: 367.8px;
+          height: 115px;
+          display: flex;
+          flex-direction: column;
+          justify-content: space-between;
+          margin-top: 40px;
+
+          p {
+            font-family: Avenir;
+            font-weight: 400;
+            font-size: 18px;
+            line-height: 100%;
+            letter-spacing: 0%;
+            color: #333;
+            margin: 0;
+
+            svg {
+              margin-right: 13px;
+            }
+          }
+        }
+
+        .btn-1 {
+          width: 238px;
+          height: 47px;
+          margin-top: 30px;
+          border-radius: 50px;
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          border: 1px solid #1BC768;
+          font-family: Avenir;
+          font-weight: 500;
+          font-size: 18px;
+          line-height: 100%;
+          letter-spacing: 0%;
+          color: #1BC768;
+          cursor: pointer;
+
+          svg {
+            margin-left: 10px;
+          }
+        }
+      }
+    }
+
+    .card2 {
+      width: 1018.05px;
+      height: 518.16px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-top: 70px;
+
+      .left {
+        width: 367.8px;
+        height: 298px;
+
+        h3 {
+          font-family: Avenir;
+          font-weight: 800;
+          font-size: 24px;
+          line-height: 100%;
+          letter-spacing: 0%;
+          color: #043CAA;
+          margin: 0;
+        }
+
+        .ul {
+          width: 367.8px;
+          height: 115px;
+          display: flex;
+          flex-direction: column;
+          justify-content: space-between;
+          margin-top: 40px;
+
+          p {
+            font-family: Avenir;
+            font-weight: 400;
+            font-size: 18px;
+            line-height: 100%;
+            letter-spacing: 0%;
+            color: #333;
+            margin: 0;
+
+            svg {
+              margin-right: 13px;
+            }
+          }
+        }
+
+        .btn-2 {
+          width: 238px;
+          height: 47px;
+          margin-top: 30px;
+          border-radius: 50px;
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          border: 1px solid #1BC768;
+          font-family: Avenir;
+          font-weight: 500;
+          font-size: 18px;
+          line-height: 100%;
+          letter-spacing: 0%;
+          color: #1BC768;
+          cursor: pointer;
+
+          svg {
+            margin-left: 10px;
+          }
+        }
+      }
+    }
+
+    .card3 {
+      width: 1018.05px;
+      height: 518.16px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-top: 70px;
+
+      .left {
+        width: 367.8px;
+        height: 298px;
+
+        h3 {
+          font-family: Avenir;
+          font-weight: 800;
+          font-size: 24px;
+          line-height: 100%;
+          letter-spacing: 0%;
+          color: #043CAA;
+          margin: 0;
+        }
+
+        .ul {
+          width: 367.8px;
+          height: 115px;
+          display: flex;
+          flex-direction: column;
+          justify-content: space-between;
+          margin-top: 40px;
+
+          p {
+            font-family: Avenir;
+            font-weight: 400;
+            font-size: 18px;
+            line-height: 100%;
+            letter-spacing: 0%;
+            color: #333;
+            margin: 0;
+
+            svg {
+              margin-right: 13px;
+            }
+          }
+        }
+
+        .btn-3 {
+          width: 238px;
+          height: 47px;
+          margin-top: 30px;
+          border-radius: 50px;
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          border: 1px solid #1BC768;
+          font-family: Avenir;
+          font-weight: 500;
+          font-size: 18px;
+          line-height: 100%;
+          letter-spacing: 0%;
+          color: #1BC768;
+          cursor: pointer;
+
+          svg {
+            margin-left: 10px;
+          }
+        }
+      }
+    }
+  }
+
+  .clients {
+    width: 1217px;
+    height: 466px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 94.3px;
+    margin-right: 220px;
+
+    .img-1 {
+      width: 648px;
+      height: 466px;
+    }
+
+    .right {
+      width: 382px;
+      height: 304px;
+
+      h1 {
+        font-family: Avenir;
+        font-weight: 800;
+        font-size: 36px;
+        line-height: 100%;
+        letter-spacing: 0%;
+        color: #000;
+        margin: 0;
+      }
+
+      .line2 {
+        width: 91px;
+        height: 5px;
+        background: linear-gradient(to right, #043CAA 50%, #1BC768 50%);
+        border-radius: 15px;
+        margin-top: 5px;
+        margin-left: 119px;
+      }
+    }
+
+    p {
+      font-family: Avenir;
+      font-weight: 400;
+      font-size: 18px;
+      line-height: 180%;
+      letter-spacing: 0%;
+      color: #7a7a7a;
+      margin: 0;
+      margin-top: 48px;
+    }
+
+    h3 {
+      font-family: Avenir;
+      font-weight: 400;
+      font-size: 18px;
+      line-height: 180%;
+      letter-spacing: 0%;
+      color: #043CAA;
+      margin: 0;
+      margin-top: 18px;
+    }
+
+    .img-2{
+      margin-top: 18px;
+    }
+  }
+}
